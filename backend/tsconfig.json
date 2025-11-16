@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",       /* Specifies which version of JavaScript the code should be compiled to */
+    "module": "commonjs",      /* Module system used by Node.js */
+    "rootDir": "./src",        /* Location of all TypeScript source files */
+    "outDir": "./dist",        /* Folder where compiled JavaScript files will be placed */
+    "esModuleInterop": true,   /* Enables compatibility with other JavaScript libraries */
+    "forceConsistentCasingInFileNames": true, /* Ensures file names use the correct letter casing */
+    "strict": true,            /* Enables strict type-checking (best practice) */
+    "skipLibCheck": true       /* Skips type checking of declaration files for faster compilation */
+  }
+}
